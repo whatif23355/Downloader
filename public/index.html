@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827">
+<meta name="description" content="Oko Source helps inspect media links and download direct media files you own or are authorized to save.">
+<title>Oko Source — Media Link Tool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">O</span><span>oko<span class="brand-light">source</span></span></a><span class="safe-pill"><i></i> SAFE MEDIA TOOL</span></header>
+<main>
+<section class="hero">
+  <div class="eyebrow"><span class="spark">✦</span> SIMPLE · FAST · RESPONSIBLE</div>
+  <h1>Save media.<br><span>Stay in control.</span></h1>
+  <p class="intro">Inspect links from your favorite platforms, or download direct media files you own or have permission to save.</p>
+  <div class="platforms" aria-label="Recognized platforms">
+    <span class="platform"><b class="yt">▶</b>YouTube</span><span class="platform"><b class="tt">♪</b>TikTok</span><span class="platform"><b class="fb">f</b>Facebook</span><span class="platform"><b class="ig">◎</b>Instagram</span><span class="platform"><b class="xx">𝕏</b>X</span><span class="platform"><b class="vm">▶</b>Vimeo</span>
+  </div>
+  <section class="tool-card">
+    <label for="urlInput">PASTE A VIDEO OR MEDIA LINK</label>
+    <div class="input-wrap"><span class="link-icon">↗</span><input id="urlInput" type="url" placeholder="https://example.com/video" autocomplete="url"><button id="clearBtn" class="clear" aria-label="Clear URL">×</button></div>
+    <button id="inspectBtn" class="primary"><span>Inspect link</span><span>→</span></button>
+    <p class="micro">Platform pages are inspected only. Direct audio/video file URLs can be downloaded if authorized.</p>
+    <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+    <article id="result" class="result" hidden>
+      <div class="result-head"><span class="result-label">LINK DETAILS</span><span id="platformTag" class="tag"></span></div>
+      <div class="media-info"><img id="thumb" alt="" hidden><div><h2 id="mediaTitle"></h2><p id="mediaAuthor"></p></div></div>
+      <p id="resultMessage" class="result-message"></p>
+      <button id="downloadBtn" class="download" hidden>↓ Download direct media file</button>
+      <a id="openLink" class="open-link" target="_blank" rel="noopener noreferrer">Open original platform ↗</a>
+    </article>
+  </section>
+  <p class="trust"><span>✓</span> No account required <span>✓</span> No media hosting <span>✓</span> Privacy-conscious</p>
+</section>
+<section class="how">
+  <div class="section-kicker">HOW IT WORKS</div><h2>Three simple steps</h2>
+  <div class="steps">
+    <div class="step"><span class="num">01</span><div class="step-icon">↗</div><h3>Paste a link</h3><p>Copy a supported platform URL or a direct media file URL.</p></div>
+    <div class="step"><span class="num">02</span><div class="step-icon">⌕</div><h3>Inspect it</h3><p>We identify the platform and retrieve public metadata when available.</p></div>
+    <div class="step"><span class="num">03</span><div class="step-icon">↓</div><h3>Save responsibly</h3><p>Download direct media files you own or are authorized to save.</p></div>
+  </div>
+</section>
+<section class="notice"><div class="notice-icon">ⓘ</div><div><h3>Respect creators and platform rules</h3><p>Oko Source does not bypass DRM, login walls, private content, or platform restrictions. Public platform links are not automatically downloadable. Use official download/export options where required.</p></div></section>
+</main>
+<footer><a class="brand footer-brand" href="/"><span class="brand-mark">O</span><span>oko<span class="brand-light">source</span></span></a><span>© <span id="year"></span> Oko Source. Use media responsibly.</span><a href="/privacy.html">Privacy</a></footer>
+<script src="/app.js" defer></script>
+</body></html>
